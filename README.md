@@ -132,20 +132,11 @@ If you use this work in your research, please cite:
 ```
 @software{vec_optimizer,
   title = {VEC-Optimizer: Intelligent Task Offloading for Vehicle Edge Computing},
-  year = {2024},
-  author = {Your Name},
-  url = {https://github.com/yourusername/vec-optimizer}
+  year = {2026},
+  author = {Vaibhav Tiwari},
+  url = {https://github.com/vaibhav-tiwari-7/VEC}
 }
 ```
 
 ## Contact
-For questions or feedback, please open an issue or contact [your contact information]. 
-## Steps:
-1. python -m venv env
-2. env\Scripts\activate
-3. pip install -r requirements.txt
-4.python train_model.py(Main model training)
-5.python train_a2c.py (for A2C model train)
-6.python run_comprehensive_test.py
-7.python main.py 
-8.python dashboard.py
+For questions or feedback, please open an issue, or reach me on [GitHub](https://github.com/vaibhav-tiwari-7) or [LinkedIn](https://www.linkedin.com/in/vaibhav-tiwari-7x).
